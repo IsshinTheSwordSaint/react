@@ -15,11 +15,15 @@ import Messages from './components/Zadania10-15/Wiadomosc.jsx';
 import ValueSelector from './components/Zadania10-15/WyswietlanieWartosci.jsx';
 import Sections from './components/Zadania10-15/Sekcje.jsx';
 import LoginForm from './components/Zadania10-15/LoginForm.jsx';
+import Timer from './components/Zadania16-21/Task16 Timer.jsx';
+import ClickNChange from './components/Zadania16-21/Task17 ClickNChange.jsx';
+import Input from './components/Zadania16-21/Task18 Wpisz.jsx';
+import ThreeColors from './components/Zadania16-21/Task19 ThreeColors.jsx';
 
 function App() {
   return (
     <div className="App">
-     <LoginForm/>
+     <ThreeColors/>
     </div>
     );
 }
