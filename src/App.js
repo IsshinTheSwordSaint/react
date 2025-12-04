@@ -19,11 +19,15 @@ import Timer from './components/Zadania16-21/Task16 Timer.jsx';
 import ClickNChange from './components/Zadania16-21/Task17 ClickNChange.jsx';
 import Input from './components/Zadania16-21/Task18 Wpisz.jsx';
 import ThreeColors from './components/Zadania16-21/Task19 ThreeColors.jsx';
+import DefaultValue from './components/Zadania 07/DefaultValue.jsx';
+import DefaultValue2 from './components/Zadania 07/Task2ClickOnEl.jsx';
+import Task1ActiveNSelected from './components/Zadania 08/Task1ActiveNSelected.jsx';
+import App2 from './components/Zadania 08/Task1ActiveNSelected.jsx';
 
 function App() {
   return (
     <div className="App">
-     <ThreeColors/>
+     <App2/>
     </div>
     );
 }
