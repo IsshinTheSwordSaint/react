@@ -21,14 +21,17 @@ import Input from './components/Zadania16-21/Task18 Wpisz.jsx';
 import ThreeColors from './components/Zadania16-21/Task19 ThreeColors.jsx';
 import DefaultValue from './components/Zadania 07/DefaultValue.jsx';
 import DefaultValue2 from './components/Zadania 07/Task2ClickOnEl.jsx';
-import Task1ActiveNSelected from './components/Zadania 08/Task1ActiveNSelected.jsx';
-import App2 from './components/Zadania 08/Task1ActiveNSelected.jsx';
+import Alert from './components/Zadania 010/Task1DynamicAlert.jsx';
+import Card from './components/Zadania 010/Task.jsx';
 
 function App() {
   return (
     <div className="App">
-     <App2/>
-    </div>
+      <Card>
+        <h2>Karta tytul</h2>
+        <p>To jest zawartosc karty</p>
+      </Card>
+      </div>
     );
 }
 
