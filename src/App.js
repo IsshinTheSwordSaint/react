@@ -23,15 +23,23 @@ import DefaultValue from './components/Zadania 07/DefaultValue.jsx';
 import DefaultValue2 from './components/Zadania 07/Task2ClickOnEl.jsx';
 import Alert from './components/Zadania 010/Task1DynamicAlert.jsx';
 import Card from './components/Zadania 010/Task.jsx';
-
+import DoubleClickTask from './components/Zadania 012/Task1OnDoubleClick.jsx';
+import Buttons from './components/Zadania 012/Task1SizeButton.jsx';
+import Task1AddClose from './components/Zadania 013/Task1AddClose.jsx';
+import Task2ChangeColor from './components/Zadania 013/Task2ChangeColor.jsx';
+import Alert1 from './components/Zadania 013/Task1AddClose.jsx';
+import Alert2 from './components/Zadania 013/Task2ChangeColor.jsx';
 function App() {
   return (
-    <div className="App">
+    /*<div className="App">
       <Card>
         <h2>Karta tytul</h2>
         <p>To jest zawartosc karty</p>
       </Card>
-      </div>
+      </div>*/
+      <>
+        <Alert2></Alert2>
+      </>
     );
 }
 
